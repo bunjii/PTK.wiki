@@ -7,3 +7,5 @@ Marcin suggestion: PTK&#95;**[ordering number]**&#95;**[subordering number]**&#9
 <p> PTK_2_2_Supports <\p>
 <p> PTK_3_Materializer <\p>
 <p> ... <\p>
+
+![scheme1](https://drive.google.com/open?id=1labixU1R1EqOzDS219N5-jtKcMPN-1YW)

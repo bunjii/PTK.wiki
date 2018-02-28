@@ -1,9 +1,9 @@
-Marcin suggestion: PTK**[ordering number]**_[**subordering number]**_**[name]** /n
-Example: 
-PTK1_1_Geometry
-PTK1_2_Material
-PTK1_3_CrossSections
-PTK2_1_Loads
-PTK2_2_Supports
-PTK3_Materializer
-...
+Marcin suggestion: PTK&#95;**[ordering number]**&#95;**[subordering number]**&#95;**[_name_]**
+<p> Example: <\p> 
+<p> PTK_1_1_Geometry <\p>
+<p> PTK_1_2_Material  <\p>
+<p> PTK_1_3_CrossSections <\p>
+<p> PTK_2_1_Loads <\p>
+<p> PTK_2_2_Supports <\p>
+<p> PTK_3_Materializer <\p>
+<p> ... <\p>

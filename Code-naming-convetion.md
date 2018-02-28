@@ -1,4 +1,4 @@
-Marcin suggestion: PTK**[ordering number]**_[**subordering number]**_**[name]**
+Marcin suggestion: PTK**[ordering number]**_[**subordering number]**_**[name]** /n
 Example: 
 PTK1_1_Geometry
 PTK1_2_Material

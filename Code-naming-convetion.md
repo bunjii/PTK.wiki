@@ -8,4 +8,4 @@ Marcin suggestion: PTK&#95;**[ordering number]**&#95;**[subordering number]**&#9
 <p> PTK_3_Materializer <\p>
 <p> ... <\p>
 
-[https://drive.google.com/open?id=1labixU1R1EqOzDS219N5-jtKcMPN-1YW](SCHEME1)
+https://drive.google.com/open?id=1labixU1R1EqOzDS219N5-jtKcMPN-1YW

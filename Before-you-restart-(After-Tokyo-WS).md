@@ -29,7 +29,7 @@ If you create your working branch from the current "develop" branch, it should b
 
 ### 3-1. Cause of the Karamba loading problem
 
-It was revealed that the main cause of the error message related to karamba when launching grasshopper was that Grasshopper loads .gha by alphanumerical order (A.gha is always loaded before B.gha in the same folders). To ensure this, we need to place karamba.gha and "PTK.gha" in the same folder since grasshopper loads plugins from multiple folder locations and we don't know in which order they are loaded. Luckily our "(P)TK.gha" comes already after "(k)aramba", we won't change the output name.
+It was revealed that the main cause of the error message related to karamba when launching grasshopper was that Grasshopper loads .gha by alphanumerical order (A.gha is always loaded before B.gha in the same folders). To ensure this, we need to place karamba.gha and "PTK.gha" in the same folder since grasshopper loads plugins from multiple folder locations and we don't know in which order they are loaded. Luckily our "(P)TK.gha" comes already after "(k)aramba.gha", we won't change the output name.
 
 ### 3-2. Where to put those files?
 

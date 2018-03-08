@@ -33,7 +33,7 @@ It was revealed that the main cause of the error message related to karamba when
 
 ### 3-2. Where to put those files?
 
-Having taken into the fact that the locations of Rhino & Grasshopper folder vary in the "absolute pass" (in my case they are "C:\Program Files\Rhinoceros 5.0 (64-bit)" and "D:\GH", respectively), I thought it a good option to use a Grasshopper's special folder called "components folder" where is designated also as a loading point for third-party plugins. 
+Having taken into the fact that the locations of Rhino & Grasshopper folder vary in the "absolute pass" (in my case they are "C:\Program Files\Rhinoceros 5.0 (64-bit)" and "D:\GH", respectively), I thought it a good option to use a Grasshopper's special folder called "components folder" where is designated also as a loading point for third-party plugins. please change the location of "karamba.gha" to your "components folder" manually.
 
 ### 3-3. How to copy automatically PTK.gha in the "components folder" when you "build"?
 

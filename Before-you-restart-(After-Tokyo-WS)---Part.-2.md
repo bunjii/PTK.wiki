@@ -1,0 +1,18 @@
+this article follows the article below:
+https://github.com/bunjii/PTK/wiki/Before-you-restart-(After-Tokyo-WS)
+
+# 4. Branching Rules
+
+I am trying to re-organize the branching rules, not by thinking alone from scratch but by introducing one of the best practices, which is [this](http://nvie.com/posts/a-successful-git-branching-model/) one made by Mr. Vincent Driessen back in 2010. there is an extension of git called "git-flow extension" implementing his concept, but my preference is not to introduce the extension but only the concepts, since the scale of our development is rather small (only five of us). 
+
+I won't (be able to) repeat the contents here, but the key points are below:  
+> * 2 "main branches" which are called "master" and "develop"  
+> * 3 types of "supporting branches" called "Feature branches", "Release branches" and "Hotfix branches"  
+
+In our case, "master" branch will be used when we finished developing of Ver. 0.5. Before that moment it stays as the record of Tokyo WS. "develop" was created, deriving from "master". "develop" will always be the main trunk of our development.  
+
+We will use a lot of "Feature" branches when we need to develop/modify some part of the codes. we make for example "feature-change-class-properties" branch or "feature-change-component-X" branch. The lifetime of a "Feature" branch is just until the finish of that specific purpose. Once the develop/modify finishes, the "Feature" branch will be merged back to "develop" branch (please don't merge back to "master" ! ). Once it is merged to the "develop", the Feature branch should be deleted both from local and remote.
+
+Since we will need to track the past change in the future, please be specific to the kind of change. We might feel like changing / improving some parts which occasionally occur to the mind while working with tasks purposed by the "Feature". 
+
+

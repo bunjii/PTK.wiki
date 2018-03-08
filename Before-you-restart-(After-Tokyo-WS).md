@@ -51,4 +51,4 @@ After:
 
 meaning that it copies "..\PTK\bin\PTK.dll" file and rename it while move it to "..\AppData\Roaming\Grasshopper\Libraries\PTK.gha", and it erases "..\PTK\bin\PTK.dll". In this way of describing the location ("%UserProfile%"), it finds the right destination in each one's computer for generating file automatically.  
 
-Just to make sure: You don't have to change manually this part, either. The changes were already made with the latest remote "develop" branch. Above just tries to let you know what has been changed. 
+Just to make sure: You don't have to change manually this part, either, otherwise mentioned as "manually". The changes were already made with the latest remote "develop" branch. Above just tries to let you know what has been changed. 

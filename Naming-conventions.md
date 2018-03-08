@@ -1,11 +1,10 @@
-# 1st gatherer: Assemble Model? (= karamba)
-Marcin suggestion: Assemble Model (PTK)
+# Component name 
+updated on 8th Mar.
 
-# 2nd gatherer: Result Model?
-Marcin suggestion: Global Model (PTK)
+### 1st gatherer --> Assemble Model (PTK)
 
-# 3rd gatherer: Detail Model?
-Marcin suggestion: Detail Model (PTK)
+### 2nd gatherer --> Global Model (PTK)
 
-# 4th one: End Model?
-Marcin suggestion: Summarized/Finished Model (PTK)
+### 3rd gatherer --> Detail Model (PTK)
+
+### 4th one: End Model --> Finished Model (PTK)

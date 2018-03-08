@@ -3,7 +3,7 @@ https://github.com/bunjii/PTK/wiki/Before-you-restart-(After-Tokyo-WS)
 
 # 4. Branching Rules
 
-I am trying to re-organize the branching rules, not by thinking alone from scratch but by introducing one of the best practices, which is [this](http://nvie.com/posts/a-successful-git-branching-model/) one made by Mr. Vincent Driessen back in 2010. there is an extension of git called "git-flow extension" implementing his concept, but my preference is not to introduce the extension but only the concepts, since the scale of our development is rather small (only five of us). 
+I am trying to re-organize the branching rules, not by thinking alone from scratch but by introducing one of the best practices, which is [this](http://nvie.com/posts/a-successful-git-branching-model/) one made by Mr. Vincent Driessen back in 2010. there is an extension of git called "git-flow extension" implementing his concept, but my intension is not to introduce the extension but only the concepts, since the scale of our development is rather small (only five of us). 
 
 I won't (be able to) repeat the contents here, but the key points are below:  
 > * 2 "main branches" which are called "master" and "develop"  

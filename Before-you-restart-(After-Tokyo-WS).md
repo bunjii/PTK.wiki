@@ -1,7 +1,8 @@
 # 1. Repository name
 
-I changed Repository name from 'PTKTest' to 'PTK', since this is not a mock-up anymore. You need to re-link your locals with the following git command using git bash in your local working directory:
-"git remote set-url origin https://github.com/bunjii/PTK.git" 
+I changed Repository name from 'PTKTest' to 'PTK', since this is not a mock-up project anymore. You need to re-link your local repository manually with the following git command using git bash in your local working directory:  
+> "git remote set-url origin https://github.com/bunjii/PTK.git"  
+
 (before it was linked with "https://github.com/bunjii/PTKTest.git")
 
 # 2. Library folder
@@ -16,6 +17,7 @@ If you create your working branch from the current "develop" branch, it should b
 │     Grasshopper.dll  
 │     karamba.gha  
 │     RhinoCommon.dll  
+│     
 ├ PTK/ (or whatever folder name)  
 │   └ PTK/  
 │     PTK.sln  

@@ -18,7 +18,7 @@ If you create your working branch from the current "develop" branch, it should b
 │     karamba.gha  
 │     RhinoCommon.dll  
 │     
-├ PTK/ (or whatever folder name)  
+├ PTK/ (or whatever folder name in your local)  
 │   └ PTK/  
 │     PTK.sln  
 │     README.md  

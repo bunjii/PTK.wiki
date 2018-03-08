@@ -13,6 +13,8 @@ In our case, "master" branch will be used when we finished developing of Ver. 0.
 
 We will use a lot of "Feature" branches when we need to develop/modify some part of the codes. we make for example "feature-change-class-properties" branch or "feature-change-component-X" branch. The lifetime of a "Feature" branch is just until the finish of that specific purpose. Once the develop/modify finishes, the "Feature" branch will be merged back to "develop" branch (please don't merge back to "master" ! ). Once it is merged to the "develop", the Feature branch should be deleted both from local and remote.
 
-Since we will need to track the past change in the future, please be specific to the kind of change. We might feel like changing / improving some parts which occasionally occur to the mind while working with tasks purposed by the "Feature". 
+Since we will need to track the past changes in the future, please be specific to the kind of change purposed by each "Feature" branch. We might feel like changing / improving some parts which occasionally occur to the mind while working with tasks purposed by the "Feature".
+
+And since "develop" will merge other branches by somebody else's "Feature" branches while you work with your "Feature" branch, it should be desirable that you work with your Feature branch in a short time frame, or from time to time you pull the current "develop" to your feature so that there will be less conflict items when you merge back your Feature branch to "develop".
 
 

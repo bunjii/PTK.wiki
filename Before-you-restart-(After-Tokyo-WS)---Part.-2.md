@@ -17,4 +17,12 @@ Since we will need to track the past changes in the future, please be specific t
 
 And since "develop" will merge other branches by somebody else's "Feature" branches while you work with your "Feature" branch, it should be desirable that you work with your Feature branch in a short time frame, or from time to time you pull the current "develop" to your feature so that there will be less conflict items when you merge back your Feature branch to "develop".
 
+(update 9th Mar. below)
+
+The naming rules of Feature/Release/Hotfix branches: (for the moment, only Feature matters..)
+
+For those "Supporting Branches", the name of the branch should start with "Feature_" (or "Release_", "Hotfix_"), followed by the content of the change, such as "Feature_Change-X-Class", etc.
+
+
+
 

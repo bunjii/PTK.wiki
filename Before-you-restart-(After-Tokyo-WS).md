@@ -9,7 +9,7 @@ I changed Repository name from 'PTKTest' to 'PTK', since this is not a mock-up p
 
 I relocated "Library" folder, and it is referenced in the relative way as follows:
 If you create your working branch from the current "develop" branch, it should be already referenced.
-(i.e. no manual change will be needed.)
+(~~i.e. no manual change will be needed.~~ you don't have to re-link manually, when you prepare the library folder and files in it in advance. (updated on 13th Mar.2018))
   
 (wherever in your local)  
 ├ Library/  

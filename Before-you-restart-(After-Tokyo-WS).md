@@ -46,7 +46,7 @@ Before:
 meaning that it copies "..\PTK\bin\PTK.dll" file and rename it as "..\PTK\bin\PTK.gha", and it erases "..\PTK\bin\PTK.dll".
   
 After:  
-> Copy "$(TargetPath)" "%UserProfile%\AppData\Roaming\Grasshopper\Libraries\$(ProjectName).gha"  
+> Copy "$(TargetPath)" "%UserProfile%\AppData\Roaming\Grasshopper\Libraries\\$(ProjectName).gha"  
 > Erase "$(TargetPath)"
 
 meaning that it copies "..\PTK\bin\PTK.dll" file and rename it while move it to "..\AppData\Roaming\Grasshopper\Libraries\PTK.gha", and it erases "..\PTK\bin\PTK.dll". In this way of describing the location ("%UserProfile%"), it finds the right destination in each one's computer for generating file automatically.  

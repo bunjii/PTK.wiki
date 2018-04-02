@@ -13,7 +13,7 @@ or in case you want to add files selectively:
 this commenting is important for further references.  
 6. Switch to your local "develop" branch  
 `git checkout develop`
-7. Merge the change in your working branch (Feature_XX) to your local develop.
+7. Merge the change in your working branch (Feature_XX) to your local develop.  
 `git merge Feature_XX`  
 8. Once again do the procedure #1 so you can make sure there's no update on remote "develop".  
 `git pull origin develop`  

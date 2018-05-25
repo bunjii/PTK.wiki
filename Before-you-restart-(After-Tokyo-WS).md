@@ -13,17 +13,17 @@ If you create your working branch from the current "develop" branch, it should b
   
 (wherever in your local)  
 ├ Library/  
-│   └ GH_IO.dll  
-│     Grasshopper.dll  
-│     karamba.gha  
-│     RhinoCommon.dll  
-│     
+│ ├ GH_IO.dll  
+│ ├ Grasshopper.dll  
+│ ├ karamba.gha  
+│ └ RhinoCommon.dll  
+│  
 ├ PTK/ (or whatever folder name in your local)  
-│   └ PTK/  
-│     PTK.sln  
-│     README.md  
-│     .git (only visible when you show "Hidden Files" in the explorer)  
-│     ...  
+│ ├ PTK/  
+│ ├ PTK.sln  
+│ ├ README.md  
+│ ├ .git (only visible when you show "Hidden Files" in the explorer)  
+│ └ ...  
   
 # 3. Changed "karamba.gha" & our "PTK.gha"'s location
 

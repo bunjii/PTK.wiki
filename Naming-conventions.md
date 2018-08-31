@@ -70,9 +70,22 @@ public void some_function(){...} // No good
 ```C#
 public void SomeFunction(){...} // OK
 ```
-
+- Use camel-case for the arguments in a method, and put the prefix "_".
 ```C#
-Use camel-case for the arguments in a method, and put the prefix "_".
-
-
-
+public void SomeFuntion(int _x){...} // OK
+```
+- Do not repeat class name as a prefix for the property names.
+```C#
+class Structure
+{
+  string StructureSomeProperty {get; private set; } // no good
+  string SomeProperty {get; private set; } // OK
+}
+```
+- Use "string" class instead of "String class"
+```C#
+String someString; // no good
+```
+```C#
+string someString; // good
+```
